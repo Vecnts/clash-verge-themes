@@ -1,6 +1,6 @@
 # clash-verge-themes
 
-Clash Verge Rev 浅色主题配色预览页：模拟 Verge 界面效果，色卡点击复制色值，一键复制或下载整套 CSS 变量。
+Clash Verge Rev 浅色主题配色预览页， Verge 主题界面效果，色卡点击复制色值，一键复制或下载整套 CSS 变量。
 
 包含四套配色：奶油棕 · 鼠尾草背景、暖米雾紫、雾蓝灰、燕麦奶咖。
 
